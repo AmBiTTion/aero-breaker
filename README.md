@@ -38,6 +38,6 @@
 
 ## 开发与许可
 
-游戏由 Gemini 辅助编写。样式、逻辑和画面绘制都在 [index.html](index.html) 里，修改后刷新页面即可测试，无需安装依赖或执行构建。
+游戏代码由来自 Google 的 Gemini 编写，Codex（OpenAI）负责上传到 GitHub。样式、逻辑和画面绘制都在 [index.html](index.html) 里，修改后刷新页面即可测试，无需安装依赖或执行构建。
 
 采用 [MIT 许可证](LICENSE)，欢迎修改、分发和提交改进。
